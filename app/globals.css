@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+:root {
+  --background: #020617;
+  --surface: #1e293b;
+  --text: #e2e8f0;
+  --teal: #2dd4bf;
+  --cyan: #22d3ee;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--background);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 22% 20%, rgba(45, 212, 191, 0.17), transparent 30rem),
+    radial-gradient(circle at 70% 8%, rgba(226, 232, 240, 0.09), transparent 32rem),
+    radial-gradient(circle at 86% 34%, rgba(34, 211, 238, 0.13), transparent 26rem),
+    var(--background);
+  color: var(--text);
+  font-family: var(--font-inter), Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+::selection {
+  background: rgba(45, 212, 191, 0.32);
+  color: #ffffff;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Shared premium surface utilities for the landing page. */
+.glass-panel {
+  border: 1px solid rgba(226, 232, 240, 0.11);
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.58), rgba(2, 6, 23, 0.62));
+  box-shadow: 0 24px 90px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(22px);
+}
+
+.grid-mask {
+  background-image:
+    linear-gradient(rgba(226, 232, 240, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(226, 232, 240, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(circle at center, black, transparent 72%);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.brand-display {
+  font-family: var(--font-plus-jakarta), var(--font-inter), Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
